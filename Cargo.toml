@@ -25,7 +25,7 @@ exn = "=0.3.1"
 hickory-net = "=0.26.4"
 hickory-proto = "=0.26.4"
 hickory-resolver = "=0.26.4"
-tokio = { version = "=1.54.1", features = ["net", "rt", "rt-multi-thread"] }
+tokio = { version = "=1.54.2", features = ["net", "rt", "rt-multi-thread"] }
 tracing = { version = "=0.1.44", features = ["log"], optional = true }
 tracing-subscriber = { version = "=0.3.23", features = ["chrono", "env-filter", "serde"], optional = true }
 
