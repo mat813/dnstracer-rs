@@ -5,6 +5,202 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v1.2.13 (2026-12-16)
+
+### Chore
+
+ - <csr-id-46b1b424c1c4c9a7594665c88c4006ffd1666b8c/> update dependency cargo-nextest to v0.9.154
+   | datasource | package       | from    | to      |
+   | ---------- | ------------- | ------- | ------- |
+   | crate      | cargo-nextest | 0.9.152 | 0.9.154 |
+ - <csr-id-a1cb7d0fe858ec8b44f7f593741d1da5c79237a8/> lock file maintenance
+ - <csr-id-6e94681b90d44528ef64c0a81ea879d4ff06ae9e/> update dependency cargo-binstall to v1.30.0
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.29.0 | 1.30.0 |
+ - <csr-id-c682fbb2fbb42b9dc85b14cb0bfa639623b886c9/> lock file maintenance
+ - <csr-id-c0a45eac5d567377bb2b7bf66678953362843cd4/> update dependency cargo-hack to v0.6.48
+   | datasource | package    | from   | to     |
+   | ---------- | ---------- | ------ | ------ |
+   | crate      | cargo-hack | 0.6.47 | 0.6.48 |
+ - <csr-id-2b93b0f251b614a19d103af414619ea539acce24/> lock file maintenance
+ - <csr-id-8efacd75e55e1c243349708a232b1d455edda719/> update dependency zipsign to v0.3.0
+   | datasource | package | from  | to    |
+   | ---------- | ------- | ----- | ----- |
+   | crate      | zipsign | 0.2.2 | 0.3.0 |
+ - <csr-id-c9ae6d4485a9b035fed0c9803fc3ad3415e45587/> update dependency cargo-sort-derives to v0.16.0
+   | datasource | package            | from   | to     |
+   | ---------- | ------------------ | ------ | ------ |
+   | crate      | cargo-sort-derives | 0.15.0 | 0.16.0 |
+ - <csr-id-4962f18fcd51cc3f10820d4bdd1da93b7e5d4a87/> update dependency cargo-hack to v0.6.47
+   | datasource | package    | from   | to     |
+   | ---------- | ---------- | ------ | ------ |
+   | crate      | cargo-hack | 0.6.46 | 0.6.47 |
+ - <csr-id-6e8a3334dea6fe37262155b509dc88e717793b51/> update docker.io/library/rust docker tag to v1.100.1
+   | datasource | package                | from    | to      |
+   | ---------- | ---------------------- | ------- | ------- |
+   | docker     | docker.io/library/rust | 1.100.0 | 1.100.1 |
+ - <csr-id-41b2c11588b532cdd8d9e6df0778dae96de182dd/> lock file maintenance
+ - <csr-id-c41ba6575e780c73fb4efa3ac3290578ba121d4f/> update rust crate rstest to v0.29.1
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | rstest  | 0.29.0 | 0.29.1 |
+ - <csr-id-7ddad9163d46119a18be8ba9276bc732b94cff44/> update dependency cargo-binstall to v1.29.0
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.28.0 | 1.29.0 |
+ - <csr-id-2090860ae2cb0861c5fa026740f824941a0ea519/> update dependency rust-lang/rust to v1.100.1
+   | datasource      | package        | from    | to      |
+   | --------------- | -------------- | ------- | ------- |
+   | github-releases | rust-lang/rust | 1.100.0 | 1.100.1 |
+ - <csr-id-13b65662922343fbb38dbf15d20414bd58c3d905/> update rust crate rstest to v0.29.0
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | rstest  | 0.28.0 | 0.29.0 |
+ - <csr-id-a14b2933251d99bd3011cfa3cf6097da925d0384/> lock file maintenance
+ - <csr-id-68091f6c673e8ceacf4f15d976f5ff9306d756e0/> update dependency cargo-binstall to v1.28.0
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.27.0 | 1.28.0 |
+ - <csr-id-1e90aff01b46ce4291793c79ab2e8d743d829d41/> update dependency cargo-sort to v2.1.5
+   | datasource | package    | from  | to    |
+   | ---------- | ---------- | ----- | ----- |
+   | crate      | cargo-sort | 2.1.4 | 2.1.5 |
+ - <csr-id-178a1b1bbc08ebf892a76d99b92410b9e75fb893/> lock file maintenance
+ - <csr-id-39dee59adaac801227604f885f34056f78b24d91/> update dependency cargo-binstall to v1.27.0
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.26.2 | 1.27.0 |
+ - <csr-id-3f40c50121246c76d9b0184cd4186e71ad9576eb/> update dependency cargo-nextest to v0.9.152
+   | datasource | package       | from    | to      |
+   | ---------- | ------------- | ------- | ------- |
+   | crate      | cargo-nextest | 0.9.151 | 0.9.152 |
+ - <csr-id-3003a679ec99edc786f8e10bda64557dea62ab49/> update docker.io/library/rust docker tag to v1.100.0
+   | datasource | package                | from   | to      |
+   | ---------- | ---------------------- | ------ | ------- |
+   | docker     | docker.io/library/rust | 1.99.1 | 1.100.0 |
+ - <csr-id-e353143a460def4e0005fa7eab70d9a192630f6e/> update dependency rust-lang/rust to v1.100.0
+   | datasource      | package        | from   | to      |
+   | --------------- | -------------- | ------ | ------- |
+   | github-releases | rust-lang/rust | 1.99.1 | 1.100.0 |
+ - <csr-id-83d00c10a0335f82197a33d22721495b5ba104c7/> update dependency cargo-sort-derives to v0.15.0
+   | datasource | package            | from   | to     |
+   | ---------- | ------------------ | ------ | ------ |
+   | crate      | cargo-sort-derives | 0.14.1 | 0.15.0 |
+ - <csr-id-54b1c7adcc20a138a675c3362bbe56d9a819a099/> lock file maintenance
+ - <csr-id-961b269d9d672b74ad2f9b7fb8355fed07c16922/> lock file maintenance
+ - <csr-id-f8d06c7517972a9fb3858023b6a304ea33e9b200/> update dependency cargo-nextest to v0.9.151
+   | datasource | package       | from    | to      |
+   | ---------- | ------------- | ------- | ------- |
+   | crate      | cargo-nextest | 0.9.150 | 0.9.151 |
+ - <csr-id-3f17dc3b5b7b5827163628b35e3c8a332571fdc1/> lock file maintenance
+ - <csr-id-f25274904bf8a814e02a4672a47341dbb4058c4f/> update dependency cargo-hack to v0.6.46
+   | datasource | package    | from   | to     |
+   | ---------- | ---------- | ------ | ------ |
+   | crate      | cargo-hack | 0.6.45 | 0.6.46 |
+ - <csr-id-041267d5fae5ea7fcca2388c76de37669eca8e10/> update dependency cargo-binstall to v1.26.2
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.26.1 | 1.26.2 |
+
+### Bug Fixes
+
+ - <csr-id-29ef6697237e5ff2a570cbd194ab4ae02646ee9a/> update rust crate tracing-subscriber to v0.3.24
+   | datasource | package            | from   | to     |
+   | ---------- | ------------------ | ------ | ------ |
+   | crate      | tracing-subscriber | 0.3.23 | 0.3.24 |
+ - <csr-id-f19011377149779859c7ae10bbb2094b360aea57/> update rust crate tracing to v0.1.45
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | tracing | 0.1.44 | 0.1.45 |
+ - <csr-id-8a2e7b8ef7bc94d99835c966f0f4932905f467a5/> update rust crate exn to v0.4.0
+   | datasource | package | from  | to    |
+   | ---------- | ------- | ----- | ----- |
+   | crate      | exn     | 0.3.1 | 0.4.0 |
+ - <csr-id-35ca63449f7a400a1b791eb532d0b938c2a1e582/> update rust crate tokio to v1.54.2
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | tokio   | 1.54.1 | 1.54.2 |
+ - <csr-id-c70625889834cb278d0e523db26a256477b1e7fe/> update hickory-dns monorepo to v0.26.4
+   | datasource | package          | from   | to     |
+   | ---------- | ---------------- | ------ | ------ |
+   | crate      | hickory-net      | 0.26.3 | 0.26.4 |
+   | crate      | hickory-proto    | 0.26.3 | 0.26.4 |
+   | crate      | hickory-resolver | 0.26.3 | 0.26.4 |
+ - <csr-id-f650c1d246463221275430fc1c51925ae8976fd3/> update rust crate clap to v4.6.10
+   | datasource | package | from  | to     |
+   | ---------- | ------- | ----- | ------ |
+   | crate      | clap    | 4.6.9 | 4.6.10 |
+ - <csr-id-0b2216b7fc35b57208826f938b466ee147d2f59b/> update rust crate clap to v4.6.9
+   | datasource | package | from  | to    |
+   | ---------- | ------- | ----- | ----- |
+   | crate      | clap    | 4.6.8 | 4.6.9 |
+ - <csr-id-d3159487a6b0dea1cbf8ef9087295965ee0829a1/> update rust crate clap to v4.6.8
+   | datasource | package | from  | to    |
+   | ---------- | ------- | ----- | ----- |
+   | crate      | clap    | 4.6.7 | 4.6.8 |
+
+### Test
+
+ - <csr-id-000036303063d8ed163d6298236f6f6e38d77d68/> update
+
+### Commit Statistics
+
+<csr-read-only-do-not-edit/>
+
+ - 39 commits contributed to the release over the course of 44 calendar days.
+ - 45 days passed between releases.
+ - 39 commits were understood as [conventional](https://www.conventionalcommits.org).
+ - 0 issues like '(#ID)' were seen in commit messages
+
+### Commit Details
+
+<csr-read-only-do-not-edit/>
+
+<details><summary>view details</summary>
+
+ * **Uncategorized**
+    - Update rust crate tracing-subscriber to v0.3.24 (29ef669)
+    - Update dependency cargo-nextest to v0.9.154 (46b1b42)
+    - Update rust crate tracing to v0.1.45 (f190113)
+    - Update rust crate exn to v0.4.0 (8a2e7b8)
+    - Lock file maintenance (a1cb7d0)
+    - Update dependency cargo-binstall to v1.30.0 (6e94681)
+    - Lock file maintenance (c682fbb)
+    - Update rust crate tokio to v1.54.2 (35ca634)
+    - Update dependency cargo-hack to v0.6.48 (c0a45ea)
+    - Lock file maintenance (2b93b0f)
+    - Update dependency zipsign to v0.3.0 (8efacd7)
+    - Update dependency cargo-sort-derives to v0.16.0 (c9ae6d4)
+    - Update dependency cargo-hack to v0.6.47 (4962f18)
+    - Update docker.io/library/rust docker tag to v1.100.1 (6e8a333)
+    - Lock file maintenance (41b2c11)
+    - Update rust crate rstest to v0.29.1 (c41ba65)
+    - Update dependency cargo-binstall to v1.29.0 (7ddad91)
+    - Update dependency rust-lang/rust to v1.100.1 (2090860)
+    - Update (0000363)
+    - Update hickory-dns monorepo to v0.26.4 (c706258)
+    - Update rust crate rstest to v0.29.0 (13b6566)
+    - Update rust crate clap to v4.6.10 (f650c1d)
+    - Lock file maintenance (a14b293)
+    - Update dependency cargo-binstall to v1.28.0 (68091f6)
+    - Update rust crate clap to v4.6.9 (0b2216b)
+    - Update dependency cargo-sort to v2.1.5 (1e90aff)
+    - Update rust crate clap to v4.6.8 (d315948)
+    - Lock file maintenance (178a1b1)
+    - Update dependency cargo-binstall to v1.27.0 (39dee59)
+    - Update dependency cargo-nextest to v0.9.152 (3f40c50)
+    - Update docker.io/library/rust docker tag to v1.100.0 (3003a67)
+    - Update dependency rust-lang/rust to v1.100.0 (e353143)
+    - Update dependency cargo-sort-derives to v0.15.0 (83d00c1)
+    - Lock file maintenance (54b1c7a)
+    - Lock file maintenance (961b269)
+    - Update dependency cargo-nextest to v0.9.151 (f8d06c7)
+    - Lock file maintenance (3f17dc3)
+    - Update dependency cargo-hack to v0.6.46 (f252749)
+    - Update dependency cargo-binstall to v1.26.2 (041267d)
+</details>
+
 ## v1.2.12 (2026-10-31)
 
 ### Chore
@@ -18,6 +214,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
    | datasource | package        | from   | to     |
    | ---------- | -------------- | ------ | ------ |
    | crate      | cargo-binstall | 1.26.0 | 1.26.1 |
+ - <csr-id-29f3af1fe7b5d09cd2ea9ad4904dbe7caef20ac9/> Bump dnstracer v1.2.12
 
 ### Documentation
 
@@ -49,9 +246,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <csr-read-only-do-not-edit/>
 
- - 8 commits contributed to the release.
+ - 9 commits contributed to the release.
  - 10 days passed between releases.
- - 8 commits were understood as [conventional](https://www.conventionalcommits.org).
+ - 9 commits were understood as [conventional](https://www.conventionalcommits.org).
  - 0 issues like '(#ID)' were seen in commit messages
 
 ### Commit Details
@@ -61,6 +258,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <details><summary>view details</summary>
 
  * **Uncategorized**
+    - Bump dnstracer v1.2.12 (29f3af1)
     - Escape control characters in the overview (0000341)
     - Limit the number of queries of a trace (0000340)
     - Update dependency cargo-nextest to v0.9.150 (81cb72c)
